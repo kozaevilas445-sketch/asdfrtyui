@@ -1,2 +1,3 @@
-def triple_attack(damage_one, damage_two, damage_three):
-    return damage_one + damage_two + damage_three
+def get_title(first_name, last_name, job):
+    title = first_name + " " + last_name + " the " + job
+    return title
