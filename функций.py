@@ -1,2 +1,2 @@
-def to_celsius(f):
-    return 5 / 9 * (f - 32)
+def hours_to_seconds(hours):
+    return hours * 60 * 60
